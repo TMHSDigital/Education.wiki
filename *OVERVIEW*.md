@@ -1,6 +1,12 @@
 ## Education Repository Overview
 
-Welcome to the **Education** repository! This repository is dedicated to providing comprehensive programming education, one language at a time. It is designed to help people of all skill levels understand and master various programming languages, tools, APIs, & more. The repository will always be evolving with new content. Feel free to add you own __[Contributing](#contributing)__
+Welcome to the **Education** repository! This repository is dedicated to providing comprehensive programming education, one language at a time. It is designed to help people of all skill levels understand and master various programming languages, tools, APIs, & more. The repository will always be evolving with new content. 
+
+---
+
+__Feel free to add your own edits, but please read --> __[Contributing](#contributing)__ first.__
+
+---
 
 ### Table of Contents
 
